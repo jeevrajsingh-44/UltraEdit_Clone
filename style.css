@@ -1,0 +1,130 @@
+nav {
+    background-color: rgb(245, 244, 244);
+    height: 70px;
+    border: 2px solid gray;
+    border-radius: 5px;
+    margin: 5%;
+    width: 80vw;
+    display: flex;
+    justify-self: center;
+    display: grid;
+    grid-template-areas: "left middle right";
+    grid-template-columns: 2fr 8fr 3fr;
+}
+
+.left {
+    grid-area: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.middle {
+    grid-area: middle;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.right {
+    grid-area: right;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    border: 2px solid black;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.download {
+    background-color: yellow;
+    border: 2px solid yellow;
+    border-radius: 5px;
+}
+
+.English {
+    border: 2px solid rgb(245, 244, 244);
+    ;
+}
+
+.image img {
+    height: 20px;
+    width: 20px;
+}
+
+main {
+    margin: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 800px;
+    gap: 20px;
+}
+
+.box {
+    background-color: rgb(210, 211, 208);
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li {
+    list-style: none;
+}
+
+.engfirst {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.engsec {
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.englink {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.englink a {
+    background: yellow;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.engshort {
+    font-size: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+
+.englong {
+    font-size: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
